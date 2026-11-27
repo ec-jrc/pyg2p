@@ -1,5 +1,11 @@
 CHANGE LOG
 ==========
+
+.. note::
+    This change log is **not maintained anymore**. Since v 3.2.5, release notes
+    are published on GitHub Releases:
+    https://github.com/ec-jrc/pyg2p/releases
+
 v 3.2.4
 -----
 * Added values in parameters, intertables and geopotentials config files 
